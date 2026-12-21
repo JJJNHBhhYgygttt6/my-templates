@@ -121,5 +121,28 @@
     "title": "РОЗПРОДАЖ Ноутбук HP EliteBook x360 1030 G2 Intel Core i5 8 ГБ RAM",
     "weight": "",
     "photos": []
+  },
+  {
+    "id": "ad_Z27SJ",
+    "label": "📋 -20% Куртка пуховик Nike Storm-Fit Windr…",
+    "title": "-20% Куртка пуховик Nike Storm-Fit Windrunner STMNT оригінал L",
+    "description": "Розпродаж! -20%\nВ наявності куртка пуховик\nNike Storm-Fit Windrunner STMNT (оригінал)\nРозмір L\nТрендова річ на холодну пору. Не продувається та вологостійка.\n100% оригінал, нова з бірками.\nВідправляю поштою.",
+    "price": "6500",
+    "condition": "Нове",
+    "brand": "Nike",
+    "seller": "Бізнес",
+    "location": "Кременчук",
+    "params": [
+      {
+        "name": "Розмір (EU / Міжнародний / UA)",
+        "value": "40 / L / 48"
+      },
+      {
+        "name": "Колір",
+        "value": "Чорний"
+      }
+    ],
+    "sourceUrl": "https://www.olx.ua/d/uk/obyavlenie/20-kurtka-puhovik-nike-storm-fit-windrunner-stmnt-orignal-l-IDZ27SJ.html",
+    "photos": []
   }
 ]
